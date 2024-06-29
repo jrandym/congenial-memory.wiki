@@ -1,0 +1,1 @@
+Check out my blog: https://jrandymac.wordpress.com/
